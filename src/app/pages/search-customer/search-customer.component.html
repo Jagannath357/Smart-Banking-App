@@ -1,0 +1,54 @@
+<app-navbar></app-navbar>
+
+<div class="page-container">
+    <div class="search-section">
+        <h2>Search Customer</h2>
+
+        <form class="search-box" (ngSubmit)="onSearchSubmit()">
+            <input type="text" name="searchField" class="search-input" placeholder="Search by Name or Account Number..."
+                [(ngModel)]="searchQuery">
+            <button type="submit" class="search-btn-icon">🔍</button>
+        </form>
+
+        <div class="search-status-message info-state" *ngIf="!hasQueryParam">
+            <p>Search for User</p>
+        </div>
+
+        <div class="search-status-message error-state" *ngIf="hasQueryParam && filteredCustomers.length === 0">
+            <p>User not found</p>
+        </div>
+
+        <div class="results-container" *ngIf="hasQueryParam && filteredCustomers.length > 0">
+            <div class="customer-card" *ngFor="let c of filteredCustomers">
+                <div class="card-header">
+                    <div class="avatar">{{ getInitials(c.name) }}</div>
+                    <div>
+                        <h3>{{ c.name }}</h3>
+                        <span class="badge badge-active">{{ c.status }}</span>
+                    </div>
+                    <button class="view-btn">View Details</button>
+                </div>
+
+                <div class="card-body">
+                    <div class="info-row">
+                        <span class="info-label">Account No:</span>
+                        <span class="info-value value-account">{{ c.accountNo }}</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-label">Current Balance:</span>
+                        <span class="info-value value-balance">₹{{ c.balance }}</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-label">Contact:</span>
+                        <span class="info-value" style="font-size: 0.85rem; color: #94a3b8;">
+                            {{ c.email }} | {{ c.mobile }}
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<app-footer></app-footer>

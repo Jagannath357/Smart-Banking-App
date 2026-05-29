@@ -1,0 +1,36 @@
+<app-navbar></app-navbar>
+<div class="page-container">
+    <div class="form-card">
+        <h2>Fund Transfer</h2>
+        <p class="form-subtitle">Move funds safely between accounts</p>
+
+        <form class="banking-form" #transferForm="ngForm" (ngSubmit)="onTransfer(transferForm)">
+            <div class="form-group">
+                <label for="sender-acc">Sender Account Number</label>
+                <input type="text" id="sender-acc" name="senderAcc" class="form-input"
+                    placeholder="e.g., 1234 5678 9012" [(ngModel)]="transferData.senderAcc" required>
+            </div>
+
+            <div class="form-group">
+                <label for="receiver-acc">Receiver Account Number</label>
+                <input type="text" id="receiver-acc" name="receiverAcc" class="form-input"
+                    placeholder="e.g., 9876 5432 1098" [(ngModel)]="transferData.receiverAcc" required>
+            </div>
+
+            <div class="form-group">
+                <label for="amount">Amount (₹)</label>
+                <input type="number" id="amount" name="amount" class="form-input amount-input" placeholder="0.00"
+                    [(ngModel)]="transferData.amount" min="1" required>
+            </div>
+
+            <div class="form-group">
+                <label for="remark">Remark</label>
+                <input type="text" id="remark" name="remark" class="form-input" placeholder="Rent, bills, gift, etc."
+                    [(ngModel)]="transferData.remark">
+            </div>
+
+            <button type="submit" class="btn-submit" [disabled]="!transferForm.form.valid">Transfer Money</button>
+        </form>
+    </div>
+</div>
+<app-footer></app-footer>

@@ -1,0 +1,365 @@
+/* Base styles to prevent scroll overlaps and clear spacing */
+.home-page {
+    display: block !important;
+    min-height: auto !important;
+    padding: 0 !important;
+    margin: 0;
+    box-sizing: border-box;
+    /* Smooth dark background canvas */
+    background-color: #0b0f19;
+    color: #f1f5f9;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+/* Common Section Headers */
+.section-header {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 3.5rem auto;
+}
+
+.section-header h2 {
+    font-size: 2.25rem;
+    font-weight: 800;
+    margin: 0 0 0.75rem 0;
+    letter-spacing: -0.5px;
+    /* Radiant electric blue to violet text gradient */
+    background: linear-gradient(to right, #38bdf8, #818cf8, #c084fc);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.section-header p {
+    color: #94a3b8;
+    /* Muted slate */
+    font-size: 1.05rem;
+    line-height: 1.5;
+    margin: 0;
+}
+
+/* ===================================================
+   1. HERO SECTION
+=================================================== */
+.hero-section {
+    background: radial-gradient(circle at top, #1e1b4b 0%, #0f172a 50%, #0b0f19 100%);
+    color: #ffffff;
+    padding: 8rem 2rem;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.hero-badge {
+    background-color: rgba(16, 185, 129, 0.12);
+    color: #34d399;
+    /* Radiant Emerald Green */
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    padding: 0.5rem 1.25rem;
+    border-radius: 50px;
+    display: inline-block;
+    margin-bottom: 1.75rem;
+    border: 1px solid rgba(16, 185, 129, 0.25);
+    box-shadow: 0 0 15px rgba(16, 185, 129, 0.1);
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    font-weight: 800;
+    margin: 0 0 1.25rem 0;
+    letter-spacing: -1.5px;
+    line-height: 1.15;
+    background: linear-gradient(to right, #ffffff, #cbd5e1);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero-content p {
+    color: #94a3b8;
+    font-size: 1.2rem;
+    line-height: 1.6;
+    margin: 0 0 2.5rem 0;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 1.25rem;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Button Framework */
+.btn {
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 600;
+    padding: 0.9rem 2rem;
+    border-radius: 10px;
+    transition: all 0.25s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #10b981, #059669);
+    color: #ffffff;
+    box-shadow: 0 4px 20px rgba(16, 185, 129, 0.3);
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 25px rgba(16, 185, 129, 0.5);
+    filter: brightness(1.1);
+}
+
+.btn-secondary {
+    background-color: rgba(255, 255, 255, 0.03);
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.btn-secondary:hover {
+    background-color: rgba(255, 255, 255, 0.08);
+    border-color: rgba(255, 255, 255, 0.3);
+    transform: translateY(-2px);
+}
+
+.btn:active {
+    transform: scale(0.98);
+}
+
+/* ===================================================
+   2. ABOUT SECTION (Alternating Rows)
+=================================================== */
+.about-section {
+    padding: 6rem 2rem;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.about-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 5.5rem;
+}
+
+.about-row {
+    display: flex;
+    align-items: center;
+    gap: 5rem;
+}
+
+.about-row.alternate {
+    flex-direction: row-reverse;
+}
+
+.about-image-wrapper,
+.about-text {
+    flex: 1;
+}
+
+/* Modern Translucent Placeholder Boxes */
+.placeholder-img {
+    height: 250px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 3.5rem;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+    position: relative;
+}
+
+/* Deep Cyberpunk Glow Vectors for Image Cards */
+.color-1 {
+    background: linear-gradient(135deg, rgba(56, 189, 248, 0.15), rgba(59, 130, 246, 0.03));
+    border-color: rgba(56, 189, 248, 0.25);
+    box-shadow: 0 15px 35px rgba(56, 189, 248, 0.08);
+}
+
+.color-2 {
+    background: linear-gradient(135deg, rgba(99, 102, 241, 0.15), rgba(139, 92, 246, 0.03));
+    border-color: rgba(99, 102, 241, 0.25);
+    box-shadow: 0 15px 35px rgba(99, 102, 241, 0.08);
+}
+
+.color-3 {
+    background: linear-gradient(135deg, rgba(16, 185, 129, 0.15), rgba(5, 14a, 105, 0.03));
+    border-color: rgba(16, 185, 129, 0.25);
+    box-shadow: 0 15px 35px rgba(16, 185, 129, 0.08);
+}
+
+.about-text h3 {
+    color: #f8fafc;
+    font-size: 1.6rem;
+    font-weight: 700;
+    margin: 0 0 1rem 0;
+}
+
+.about-text p {
+    color: #94a3b8;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    margin: 0;
+}
+
+/* ===================================================
+   3. FEATURE SECTION (3-Column Glass Grid)
+=================================================== */
+.feature-section {
+    background-color: #090d16;
+    /* Dark Contrast Panel Break */
+    padding: 6rem 2rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.04);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+.feature-grid {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 2.5rem;
+}
+
+.feature-card {
+    background-color: rgba(30, 41, 59, 0.4);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    border-radius: 16px;
+    padding: 3rem 2rem;
+    text-align: center;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1),
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-6px);
+    border-color: rgba(56, 189, 248, 0.3);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4), 0 0 20px rgba(56, 189, 248, 0.05);
+}
+
+.feature-icon {
+    font-size: 2.25rem;
+    margin-bottom: 1.5rem;
+    filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.3));
+}
+
+.feature-card h3 {
+    color: #f8fafc;
+    font-size: 1.35rem;
+    font-weight: 600;
+    margin: 0 0 0.75rem 0;
+}
+
+.feature-card p {
+    color: #94a3b8;
+    font-size: 0.98rem;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* ===================================================
+   4. FUTURE IMPROVEMENTS (4-Column Roadmap)
+=================================================== */
+.improvements-section {
+    padding: 6rem 2rem;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.improvements-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 2rem;
+}
+
+.improvement-card {
+    background-color: rgba(17, 24, 39, 0.55);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 16px;
+    padding: 2rem;
+    position: relative;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    transition: border-color 0.2s ease;
+}
+
+.improvement-card:hover {
+    border-color: rgba(168, 85, 247, 0.3);
+    /* Subtle purple ring on trace */
+}
+
+.step-num {
+    font-size: 2.25rem;
+    font-weight: 900;
+    color: rgba(255, 255, 255, 0.04);
+    /* Sleek phantom text style */
+    position: absolute;
+    top: 1rem;
+    right: 1.5rem;
+    line-height: 1;
+}
+
+.improvement-card h3 {
+    color: #f1f5f9;
+    font-size: 1.15rem;
+    font-weight: 700;
+    margin: 0 0 0.85rem 0;
+    padding-right: 2rem;
+}
+
+.improvement-card p {
+    color: #94a3b8;
+    font-size: 0.92rem;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* ===================================================
+   RESPONSIVE DESIGN BREAKPOINTS
+=================================================== */
+@media (max-width: 768px) {
+    .hero-content h1 {
+        font-size: 2.5rem;
+    }
+
+    .hero-section {
+        padding: 5rem 1.5rem;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+        width: 100%;
+        max-width: 300px;
+        margin: 0 auto;
+    }
+
+    .btn {
+        width: 100%;
+        text-align: center;
+    }
+
+    .about-section {
+        padding: 4rem 1.5rem;
+    }
+
+    .about-row,
+    .about-row.alternate {
+        flex-direction: column;
+        gap: 2.5rem;
+    }
+
+    .placeholder-img {
+        height: 200px;
+    }
+}

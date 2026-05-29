@@ -1,0 +1,178 @@
+<app-navbar></app-navbar>
+<div class="page-container">
+    <div class="dashboard-wrapper">
+        <div class="dashboard-header">
+            <h2>Welcome Back, User</h2>
+            <p class="dashboard-subtitle">Financial summary for today</p>
+        </div>
+
+        <div class="dashboard-grid">
+            <div class="stat-card balance-card">
+                <div class="card-icon">💼</div>
+                <div class="card-info">
+                    <span class="card-label">Available Balance</span>
+                    <h3 class="card-value">₹50,000</h3>
+                </div>
+            </div>
+            <div class="stat-card deposit-card">
+                <div class="card-icon">📈</div>
+                <div class="card-info">
+                    <span class="card-label">Total Deposited</span>
+                    <h3 class="card-value">₹15,000</h3>
+                </div>
+            </div>
+            <div class="stat-card withdraw-card">
+                <div class="card-icon">📉</div>
+                <div class="card-info">
+                    <span class="card-label">Total Withdrawn</span>
+                    <h3 class="card-value">₹5,00,000</h3>
+                </div>
+            </div>
+            <div class="stat-card loan-card">
+                <div class="card-icon">🏛️</div>
+                <div class="card-info">
+                    <span class="card-label">Active Loan Balance</span>
+                    <h3 class="card-value">₹1,00,000</h3>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="loan-request-section">
+        <div class="loan-content">
+            <h2>Need a Personal Loan?</h2>
+            <p>
+                Apply instantly for personal, home or education loans with low interest rates
+                and flexible EMI options designed for your financial goals.
+            </p>
+            <button routerLink="/loan-request">Apply For Loan</button>
+        </div>
+    </div>
+
+    <div class="graph-div">
+        <div class="graph-section">
+            <h2>Yearly Transactions Overview</h2>
+            <p>Track total banking transactions completed each year</p>
+            <div class="graph-container">
+                <div class="bar-item">
+                    <span class="year">2020</span>
+                    <div class="bar bar1"></div>
+                    <span class="count">120</span>
+                </div>
+                <div class="bar-item">
+                    <span class="year">2021</span>
+                    <div class="bar bar2"></div>
+                    <span class="count">180</span>
+                </div>
+                <div class="bar-item">
+                    <span class="year">2022</span>
+                    <div class="bar bar3"></div>
+                    <span class="count">240</span>
+                </div>
+                <div class="bar-item">
+                    <span class="year">2023</span>
+                    <div class="bar bar4"></div>
+                    <span class="count">310</span>
+                </div>
+                <div class="bar-item">
+                    <span class="year">2024</span>
+                    <div class="bar bar5"></div>
+                    <span class="count">400</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="monthly-graph-section">
+            <h2>Monthly Transactions Overview</h2>
+            <p>Track daily transaction count for the current month</p>
+            <div class="monthly-graph-container">
+                <div class="day-bar-item">
+                    <span class="day">1</span>
+                    <div class="day-bar d1"></div>
+                    <span class="day-count">12</span>
+                </div>
+                <div class="day-bar-item">
+                    <span class="day">5</span>
+                    <div class="day-bar d2"></div>
+                    <span class="day-count">18</span>
+                </div>
+                <div class="day-bar-item">
+                    <span class="day">10</span>
+                    <div class="day-bar d3"></div>
+                    <span class="day-count">25</span>
+                </div>
+                <div class="day-bar-item">
+                    <span class="day">15</span>
+                    <div class="day-bar d4"></div>
+                    <span class="day-count">30</span>
+                </div>
+                <div class="day-bar-item">
+                    <span class="day">20</span>
+                    <div class="day-bar d5"></div>
+                    <span class="day-count">22</span>
+                </div>
+                <div class="day-bar-item">
+                    <span class="day">25</span>
+                    <div class="day-bar d6"></div>
+                    <span class="day-count">28</span>
+                </div>
+                <div class="day-bar-item">
+                    <span class="day">30</span>
+                    <div class="day-bar d7"></div>
+                    <span class="day-count">35</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="quick-actions-section">
+        <h2>Quick Banking Actions</h2>
+        <div class="quick-actions-grid">
+            <div class="action-card">
+                <h3>Fund Transfer</h3>
+                <p>Transfer money securely between bank accounts.</p>
+                <button routerLink="/fund-transfer">Transfer</button>
+            </div>
+            <div class="action-card">
+                <h3>Deposit Money</h3>
+                <p>Add money instantly into your savings account.</p>
+                <button routerLink="/deposit">Deposit</button>
+            </div>
+            <div class="action-card">
+                <h3>Withdraw Money</h3>
+                <p>Withdraw money instantly from your savings account.</p>
+                <button routerLink="/withdrawal">Withdraw</button>
+            </div>
+            <div class="action-card">
+                <h3>EMI Calculator</h3>
+                <p>Calculate monthly EMI for your loan amount.</p>
+                <button routerLink="/emi-calculator">Calculate</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="recent-activity-section">
+        <h2>Recent Activity Summary</h2>
+        <div class="activity-grid">
+            <div class="activity-card">
+                <h3>₹10,000</h3>
+                <p>Salary Credited</p>
+            </div>
+            <div class="activity-card">
+                <h3>₹2,000</h3>
+                <p>Electricity Bill Paid</p>
+            </div>
+            <div class="activity-card">
+                <h3>₹5,500</h3>
+                <p>Online Shopping Payment</p>
+            </div>
+            <div class="activity-card">
+                <h3>₹12,000</h3>
+                <p>Fixed Deposit Added</p>
+            </div>
+        </div>
+    </div>
+    <app-mini-statement style="align-self: stretch;"></app-mini-statement>
+    <app-transaction-history style="align-self: stretch;"></app-transaction-history>
+</div>
+<app-footer></app-footer>

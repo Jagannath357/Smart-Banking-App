@@ -1,0 +1,16 @@
+<nav class="admin-navbar">
+    <div class="admin-logo">
+        <h2>🏦 Admin Panel</h2>
+    </div>
+
+    <ul class="admin-nav-links">
+        <li><a routerLink="/admin">Dashboard</a></li>
+        <li><a routerLink="/admin/users" routerLinkActive="active">Users</a></li>
+        <li><a routerLink="/admin/accounts" routerLinkActive="active">Accounts</a></li>
+        <li><a routerLink="/admin/transactions" routerLinkActive="active">Transactions</a></li>
+        <li><a routerLink="/admin/loans" routerLinkActive="active">Loans</a></li>
+        <li><a routerLink="/admin/reports" routerLinkActive="active">Reports</a></li>
+        <li><a routerLink="/admin/settings" routerLinkActive="active">Settings</a></li>
+        <li><a (click)="onLogout()">Logout</a></li>
+    </ul>
+</nav>

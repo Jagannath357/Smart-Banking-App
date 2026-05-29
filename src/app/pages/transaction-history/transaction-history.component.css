@@ -1,0 +1,170 @@
+/* Container layout stretching across the screen */
+.page-container {
+    padding: 0 2rem;
+    min-height: fit-content;
+    /* Adjusts for header/footer spacing */
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    background: transparent;
+}
+
+/* Base sheet card styling holding the table - Dark Glass */
+.ledger-card {
+    background-color: rgba(22, 30, 49, 0.65);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-radius: 12px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.35);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    width: 100%;
+    max-width: 1000px;
+    /* Wider interface layout for accounting data sheets */
+    overflow: hidden;
+}
+
+.ledger-header {
+    padding: 2rem 2rem 1.5rem 2rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.ledger-header h2 {
+    color: #ffffff;
+    margin: 0 0 0.25rem 0;
+    font-size: 1.6rem;
+    font-weight: 700;
+}
+
+.ledger-subtitle {
+    color: #94a3b8;
+    font-size: 0.9rem;
+    margin: 0;
+}
+
+/* Prevents broken responsive interfaces on smaller standard screens */
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+    /* Adds horizontal scrolling gracefully if viewport shrinks */
+}
+
+/* Clean Core Table Design */
+.transaction-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    font-size: 0.95rem;
+}
+
+/* Headers layout setting */
+.transaction-table th {
+    background-color: rgba(15, 23, 42, 0.5);
+    color: #94a3b8;
+    font-weight: 600;
+    padding: 1rem 1.5rem;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Standard Data Cell Sizing */
+.transaction-table td {
+    padding: 1.2rem 1.5rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+    color: #cbd5e1;
+    vertical-align: middle;
+}
+
+/* Alternating zebra stripes optimized for dark modes instead of bright bars */
+.transaction-table tbody tr:nth-child(even) {
+    background-color: rgba(255, 255, 255, 0.01);
+}
+
+/* Slight cell micro-layouts */
+.cell-date {
+    color: #94a3b8 !important;
+}
+
+.cell-txid {
+    font-family: monospace;
+    font-size: 0.95rem;
+    letter-spacing: 0.5px;
+    color: #94a3b8;
+}
+
+/* Color Coding Transaction Currency Changes */
+.cell-amount {
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.amount-credit {
+    color: #34d399;
+    /* Green text formatting for incoming resources */
+}
+
+.amount-debit {
+    color: #e2e8f0;
+    /* Pure functional neutral text for withdrawals */
+}
+
+/* Transaction Types Badges */
+.type-badge {
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 0.25rem 0.6rem;
+    border-radius: 4px;
+    background-color: rgba(255, 255, 255, 0.05);
+    color: #cbd5e1;
+}
+
+.type-deposit {
+    background-color: rgba(16, 185, 129, 0.15);
+    color: #34d399;
+}
+
+.type-withdrawal {
+    background-color: rgba(239, 68, 68, 0.15);
+    color: #f87171;
+}
+
+.type-transfer {
+    background-color: rgba(59, 130, 246, 0.15);
+    color: #60a5fa;
+}
+
+/* Status Pill Indicators styling logic blocks */
+.status-pill {
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 0.3rem 0.75rem;
+    border-radius: 50px;
+    display: inline-block;
+    text-align: center;
+}
+
+.status-success {
+    background-color: rgba(16, 185, 129, 0.12);
+    color: #34d399;
+    border: 1px solid rgba(16, 185, 129, 0.25);
+}
+
+.status-pending {
+    background-color: rgba(245, 158, 11, 0.12);
+    color: #fbbf24;
+    border: 1px solid rgba(245, 158, 11, 0.25);
+}
+
+.status-failed {
+    background-color: rgba(239, 68, 68, 0.12);
+    color: #f87171;
+    border: 1px solid rgba(239, 68, 68, 0.25);
+}
+
+/* Subtle highlights as users hover individual transaction items */
+.transaction-table tbody tr:hover {
+    background-color: rgba(255, 255, 255, 0.03);
+    transition: background-color 0.15s ease-in-out;
+}

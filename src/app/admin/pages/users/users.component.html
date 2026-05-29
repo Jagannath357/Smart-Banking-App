@@ -1,0 +1,33 @@
+<app-admin-navbar></app-admin-navbar>
+<div class="users-container">
+
+    <h2>Users Management</h2>
+
+    <input type="text" [(ngModel)]="searchText" placeholder="Search User..." class="search-box">
+
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Mobile</th>
+                    <th>Aadhaar</th>
+                    <th>Gender</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr *ngFor="let user of filteredUsers">
+                    <td>{{user.name}}</td>
+                    <td>{{user.email}}</td>
+                    <td>{{user.mobile}}</td>
+                    <td>{{user.aadhaar}}</td>
+                    <td>{{user.gender}}</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+</div>
+<app-footer></app-footer>

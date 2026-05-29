@@ -1,0 +1,178 @@
+/* Container layout centering content on the screen space */
+.page-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: calc(100vh - 160px);
+    /* Adjusts for header/footer margins */
+    background-color: #090d16;
+    /* Clean deep space canvas foundation */
+    padding: 2rem 1rem;
+    box-sizing: border-box;
+}
+
+/* Modern Glassmorphism Card Frame holding input items */
+.loan-card {
+    background: rgba(22, 30, 49, 0.7);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    padding: 3rem 2.5rem;
+    /* Balanced layout breathing room padding */
+    border-radius: 16px;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    width: 100%;
+    max-width: 520px;
+    /* Refined standard width blueprint */
+    box-sizing: border-box;
+}
+
+.loan-card h2 {
+    font-size: 2rem;
+    font-weight: 800;
+    margin: 0 0 0.5rem 0;
+    letter-spacing: -0.5px;
+    /* Clean metallic gradient text */
+    background: linear-gradient(to right, #ffffff, #cbd5e1);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.form-subtitle {
+    color: #94a3b8;
+    /* Balanced slate text layout description */
+    font-size: 0.95rem;
+    margin: 0 0 2.25rem 0;
+    line-height: 1.5;
+}
+
+/* Core Form Configuration layout */
+.banking-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+/* Side-by-side flexbox configuration values tracking layout metrics fields */
+.form-row {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.form-row .form-group {
+    flex: 1;
+    min-width: 0;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+/* Structural Label Layout styling tags */
+.form-group label {
+    color: #94a3b8;
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+}
+
+/* Form Input Elements Framework - Deep Integrated Fields */
+.form-input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0.85rem 1.25rem;
+    font-size: 0.95rem;
+    color: #ffffff;
+    background-color: rgba(15, 23, 42, 0.6);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    font-family: inherit;
+    transition: all 0.2s ease;
+}
+
+.form-input::placeholder {
+    color: #475569;
+}
+
+/* Dynamic dropdown selector mechanics styles override */
+.form-select {
+    cursor: pointer;
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%2364748b'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M19 9l-7 7-7-7'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 1rem center;
+    background-size: 1.25rem;
+    padding-right: 2.5rem;
+}
+
+/* Correct select menu dropdown options styling for dark theme engines */
+.form-select option {
+    background-color: #1e293b;
+    color: #ffffff;
+}
+
+.form-select option:disabled {
+    color: #475569;
+}
+
+/* Textarea input spacing mechanics options */
+.form-textarea {
+    min-height: 95px;
+    resize: vertical;
+}
+
+/* Specialized emphasis highlight options targeting metrics quantities */
+.metrics-input {
+    font-weight: 600;
+    color: #fbbf24;
+    /* Refined neon amber metric text */
+}
+
+/* Active field focus system mechanics with Cyber Halo Ring */
+.form-input:focus {
+    outline: none;
+    background-color: rgba(15, 23, 42, 0.9);
+    border-color: #f59e0b;
+    /* Golden amber focus border tracker */
+    box-shadow: 0 0 0 4px rgba(245, 158, 11, 0.15);
+}
+
+/* Primary Form Action Processing Button Layout - Glowing Sunset Gold Gradient */
+.btn-submit {
+    background: linear-gradient(135deg, #f59e0b, #d97706);
+    color: #ffffff;
+    border: none;
+    padding: 14px;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 10px;
+    cursor: pointer;
+    box-shadow: 0 4px 14px rgba(245, 158, 11, 0.3);
+    transition: all 0.2s ease;
+    margin-top: 1rem;
+}
+
+/* Interactive Hover/Active changes state properties */
+.btn-submit:hover {
+    box-shadow: 0 6px 20px rgba(245, 158, 11, 0.45);
+    filter: brightness(1.1);
+}
+
+.btn-submit:active {
+    transform: scale(0.98);
+}
+
+/* Mobile responsive alignment handling framework */
+@media (max-width: 540px) {
+    .form-row {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+
+    .loan-card {
+        padding: 2.5rem 1.5rem;
+    }
+}

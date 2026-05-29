@@ -1,0 +1,18 @@
+<nav class="navbar">
+    <div class="nav-brand">SBA</div>
+    <div class="nav-links">
+        <a routerLink="/search-customer" routerLinkActive="active">Search Customer</a>
+        <a routerLink="/dashboard" routerLinkActive="active">Dashboard</a>
+        <!-- <a routerLink="/deposit" routerLinkActive="active">Deposit</a> -->
+        <!-- <a routerLink="/withdrawal" routerLinkActive="active">Withdraw</a> -->
+        <!-- <a routerLink="/fund-transfer" routerLinkActive="active">Transfer</a> -->
+        <a routerLink="/loan-request" routerLinkActive="active">Loan Request</a>
+        <a routerLink="/emi-calculator" routerLinkActive="active">EMI Calculator</a>
+        <a routerLink="/profile" routerLinkActive="active">Profile</a>
+        <a routerLink="/login" routerLinkActive="active" *ngIf="!isLoggedIn; else Logout">Login</a>
+        <ng-template #Logout>
+            <a (click)="logout()" style="cursor: pointer;">Logout</a>
+        </ng-template>
+
+    </div>
+</nav>

@@ -1,0 +1,50 @@
+<app-admin-navbar></app-navbar>
+    <div class="transaction-page">
+
+        <h2>Global Transaction Ledger</h2>
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>Account Context</th>
+                        <th>Type</th>
+                        <th>Reference / Remark</th>
+                        <th>Amount</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr *ngFor="let t of transactions">
+                        <td class="cell-date">{{ t.date | date:'dd-MM-yyyy HH:mm' }}</td>
+                        <td class="cell-account"><strong>{{ t.accountNo }}</strong></td>
+                        <td>
+                            <span class="type-badge" [ngClass]="{
+                            'badge-deposit': getTransactionGroup(t.type) === 'deposit',
+                            'badge-withdraw': getTransactionGroup(t.type) === 'withdraw',
+                            'badge-transfer': getTransactionGroup(t.type) === 'transfer'
+                        }">
+                                {{ t.type }}
+                            </span>
+                        </td>
+                        <td class="cell-remark">{{ t.remark || 'Standard Processing Ledger' }}</td>
+                        <td class="cell-amount" [ngClass]="{
+                        'text-credit': getTransactionGroup(t.type) === 'deposit',
+                        'text-debit': getTransactionGroup(t.type) !== 'deposit'
+                    }">
+                            {{ getTransactionGroup(t.type) === 'deposit' ? '+' : '-' }}₹{{ Math.abs(t.amount) |
+                            number:'1.2-2' }}
+                        </td>
+                    </tr>
+
+                    <tr *ngIf="transactions.length === 0">
+                        <td colspan="5" class="empty-ledger-row">No transaction events have been logged inside the
+                            active auditing lifecycle.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+    </div>
+    <app-footer></app-footer>

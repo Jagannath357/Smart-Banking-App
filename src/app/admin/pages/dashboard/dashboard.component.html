@@ -1,0 +1,80 @@
+<app-admin-navbar></app-admin-navbar>
+
+<div class="admin-dashboard-container">
+
+    <div class="dashboard-heading">
+        <h1>Admin Dashboard</h1>
+        <p>Manage all bank users and monitor banking activities</p>
+    </div>
+
+    <div class="admin-stats-grid">
+        <div class="admin-card users-card">
+            <h3>Total Users</h3>
+            <h2>125</h2>
+        </div>
+
+        <div class="admin-card accounts-card">
+            <h3>Total Accounts</h3>
+            <h2>210</h2>
+        </div>
+
+        <div class="admin-card deposits-card">
+            <h3>Total Deposits</h3>
+            <h2>₹12,50,000</h2>
+        </div>
+
+        <div class="admin-card loans-card">
+            <h3>Total Loans</h3>
+            <h2>₹25,00,000</h2>
+        </div>
+    </div>
+
+    <div class="users-table-section">
+        <h2>Registered Users</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Account No</th>
+                    <th>Email</th>
+                    <th>Balance</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr *ngFor="let user of users">
+                    <td>{{user.name}}</td>
+                    <td>{{user.account}}</td>
+                    <td>{{user.email}}</td>
+                    <td>₹{{user.balance}}</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="recent-transactions">
+        <h2>Recent Transactions</h2>
+        <div class="transaction-card">
+            <strong>₹10,000</strong> transferred from Rahul Sharma
+        </div>
+        <div class="transaction-card">
+            <strong>₹5,000</strong> deposited by Priya Verma
+        </div>
+        <div class="transaction-card">
+            <strong>₹20,000</strong> loan approved for Amit Kumar
+        </div>
+    </div>
+
+    <div class="loan-request-section">
+        <h2>Pending Loan Requests</h2>
+        <div class="loan-item">
+            <span>Rahul Sharma requested <strong>₹2,00,000</strong> Personal Loan</span>
+            <button>Approve</button>
+        </div>
+        <div class="loan-item">
+            <span>Priya Verma requested <strong>₹5,00,000</strong> Home Loan</span>
+            <button>Approve</button>
+        </div>
+    </div>
+
+</div>
+<app-footer></app-footer>

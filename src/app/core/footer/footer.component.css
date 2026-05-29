@@ -1,0 +1,19 @@
+.main-footer {
+    background-color: #1e293b;
+    /* Slate Blue */
+    color: #94a3b8;
+    /* Muted gray text */
+    text-align: center;
+    padding: 1rem 0;
+    font-size: 0.85rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+
+    /* Sticky footer setup */
+    /* position: fixed;
+    bottom: 0;
+    width: 100%; */
+}
+
+.main-footer p {
+    margin: 0;
+}

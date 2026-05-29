@@ -1,0 +1,33 @@
+.main-header {
+    /* Rich, semi-translucent dark background with blur effect */
+    background: rgba(15, 23, 42, 0.6);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    padding: 1.25rem 2rem;
+
+    /* Clean neon divider border line on the bottom */
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.main-header h2 {
+    margin: 0;
+    font-size: 1.75rem;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    text-align: center;
+    position: relative;
+
+    /* Eye-catching electric cyan to indigo text gradient */
+    background: linear-gradient(to right, #06b6d4, #3b82f6, #6366f1);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    /* Smooth transition for any interactive animations */
+    transition: transform 0.3s ease;
+}
+
+/* Subtle interactive scaling effect when the user interacts near the logo/header text */
+.main-header h2:hover {
+    transform: scale(1.02);
+}

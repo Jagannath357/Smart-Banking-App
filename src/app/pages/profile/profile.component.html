@@ -1,0 +1,63 @@
+<app-navbar></app-navbar>
+<div class="page-container">
+    <div class="profile-dashboard-layout">
+
+        <aside class="profile-sidebar-card">
+            <div class="avatar-wrapper">
+                <img src="../../../assets/profile_image.jpg"
+                    alt="Customer Profile Picture" class="profile-avatar">
+                <div class="status-indicator online"></div>
+            </div>
+            <div class="profile-meta-info">
+                <h3>{{ profileData.fullName || 'User Name' }}</h3>
+                <p class="profile-role">Premium Account Holder</p>
+                <div class="badge-container">
+                    <span class="status-badge verified">Verified</span>
+                </div>
+            </div>
+            <hr class="card-divider">
+            <div class="quick-stats">
+                <div class="stat-item">
+                    <span class="stat-label">Member Since</span>
+                    <span class="stat-value">May 2024</span>
+                </div>
+            </div>
+        </aside>
+
+        <main class="form-card">
+            <h2>Profile Management</h2>
+            <p class="form-subtitle">Keep your contact details up to date</p>
+
+            <form class="banking-form" #profileForm="ngForm" (ngSubmit)="onUpdateProfile(profileForm)">
+                <div class="form-group">
+                    <label for="full-name">Full Name</label>
+                    <input type="text" id="full-name" name="fullName" class="form-input" placeholder="e.g., John Doe"
+                        [(ngModel)]="profileData.fullName" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" class="form-input"
+                        placeholder="e.g., john.doe@email.com" [(ngModel)]="profileData.email" required email>
+                </div>
+
+                <div class="form-group">
+                    <label for="mobile">Mobile Number</label>
+                    <input type="tel" id="mobile" name="mobile" class="form-input" placeholder="e.g., +1 (555) 000-0000"
+                        [(ngModel)]="profileData.mobile" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="address">Residential Address</label>
+                    <textarea id="address" name="address" class="form-input form-textarea"
+                        placeholder="Street, Apartment, City, Postal Code" [(ngModel)]="profileData.address"
+                        required></textarea>
+                </div>
+
+                <button type="submit" class="btn-submit" [disabled]="!profileForm.form.valid">Update Profile</button>
+            </form>
+        </main>
+
+    </div>
+</div>
+<app-footer></app-footer>

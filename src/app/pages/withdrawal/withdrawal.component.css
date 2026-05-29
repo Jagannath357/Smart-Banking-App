@@ -1,0 +1,135 @@
+/* Container layout to center the form card on the page */
+.page-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: calc(100vh - 160px);
+    /* Adjusts for header/footer spacing */
+    background-color: #090d16;
+    /* Clean deep space canvas foundation */
+    padding: 2rem 1rem;
+    /* Standardized fluid padding boundaries */
+    box-sizing: border-box;
+}
+
+/* Modern Glassmorphic Card Frame holding debit/withdrawal tools */
+.form-card {
+    background: rgba(22, 30, 49, 0.7);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    padding: 3rem 2.5rem;
+    border-radius: 16px;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    width: 100%;
+    max-width: 480px;
+    /* Refined width blueprint profile */
+    box-sizing: border-box;
+}
+
+.form-card h2 {
+    font-size: 2rem;
+    font-weight: 800;
+    margin: 0 0 0.5rem 0;
+    letter-spacing: -0.5px;
+    /* Clean metallic gradient text */
+    background: linear-gradient(to right, #ffffff, #cbd5e1);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.form-subtitle {
+    color: #94a3b8;
+    /* Balanced slate text description layout */
+    font-size: 0.95rem;
+    margin: 0 0 2.25rem 0;
+    line-height: 1.5;
+}
+
+/* Form structure */
+.banking-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+/* Label styling */
+.form-group label {
+    color: #94a3b8;
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+}
+
+/* Form Input Elements Framework - Deep Integrated Fields */
+.form-input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0.85rem 1.25rem;
+    font-size: 0.95rem;
+    color: #ffffff;
+    background-color: rgba(15, 23, 42, 0.6);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    transition: all 0.2s ease;
+}
+
+.form-input::placeholder {
+    color: #475569;
+}
+
+/* Highlight input on focus with Crimson Cyber Halo Ring */
+.form-input:focus {
+    outline: none;
+    background-color: rgba(15, 23, 42, 0.9);
+    border-color: #ef4444;
+    /* Glowing Crimson Red path tracker */
+    box-shadow: 0 0 0 4px rgba(239, 68, 68, 0.15);
+}
+
+/* Special formatting for amount text field - Glowing Cherry Red outgoing volume markup */
+.amount-input {
+    font-weight: 700;
+    color: #f87171;
+    font-size: 1.15rem;
+    letter-spacing: 0.5px;
+}
+
+/* Action Button - Vibrant Crimson Red Outgoing Debit Gradient */
+.btn-submit {
+    background: linear-gradient(135deg, #ef4444, #dc2626);
+    color: #ffffff;
+    border: none;
+    padding: 14px;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 10px;
+    cursor: pointer;
+    box-shadow: 0 4px 14px rgba(239, 68, 68, 0.3);
+    transition: all 0.2s ease;
+    margin-top: 1rem;
+}
+
+/* Button interactive states */
+.btn-submit:hover {
+    box-shadow: 0 6px 20px rgba(239, 68, 68, 0.45);
+    filter: brightness(1.1);
+}
+
+.btn-submit:active {
+    transform: scale(0.98);
+}
+
+/* Responsive adjustment for clean card viewport margins */
+@media (max-width: 540px) {
+    .form-card {
+        padding: 2.5rem 1.5rem;
+    }
+}

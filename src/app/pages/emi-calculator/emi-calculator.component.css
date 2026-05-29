@@ -1,0 +1,198 @@
+/* Container layout centering content on the screen space */
+.page-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: calc(100vh - 160px);
+    /* Adjusts for header/footer margins */
+    background-color: #090d16;
+    /* Clean deep space canvas foundation */
+    padding: 2rem 1rem;
+    box-sizing: border-box;
+}
+
+/* Modern Glassmorphism Card Frame holding calculation tools */
+.calculator-card {
+    background: rgba(22, 30, 49, 0.7);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    padding: 3rem 2.5rem;
+    border-radius: 16px;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    width: 100%;
+    max-width: 520px;
+    box-sizing: border-box;
+}
+
+.calculator-card h2 {
+    font-size: 2rem;
+    font-weight: 800;
+    margin: 0 0 0.5rem 0;
+    letter-spacing: -0.5px;
+    /* Electric silver metallic text gradient */
+    background: linear-gradient(to right, #ffffff, #cbd5e1);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.form-subtitle {
+    color: #94a3b8;
+    /* Balanced slate text layout description */
+    font-size: 0.95rem;
+    margin: 0 0 2.25rem 0;
+    line-height: 1.5;
+}
+
+/* Core Form Configuration layout */
+.banking-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+/* Side-by-side flexbox layout tracking duration and rates */
+.form-row {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.form-row .form-group {
+    flex: 1;
+    min-width: 0;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+/* Structural Label Layout styling tags */
+.form-group label {
+    color: #94a3b8;
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+}
+
+/* Form Input Elements Framework - Deep Integrated Fields */
+.form-input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0.85rem 1.25rem;
+    font-size: 0.95rem;
+    color: #ffffff;
+    background-color: rgba(15, 23, 42, 0.6);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    transition: all 0.2s ease;
+}
+
+.form-input::placeholder {
+    color: #475569;
+}
+
+/* Inline Prefix currency alignment wrapper */
+.input-prefix-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.input-prefix {
+    position: absolute;
+    left: 1.25rem;
+    color: #94a3b8;
+    font-weight: 600;
+    font-size: 1rem;
+    pointer-events: none;
+    opacity: 0.8;
+}
+
+/* Extra left padding offset to prevent text collision with prefix symbol */
+.input-prefix-wrapper .form-input {
+    padding-left: 2.5rem;
+}
+
+/* Active field focus highlights with Cyber Halo Ring */
+.form-input:focus {
+    outline: none;
+    background-color: rgba(15, 23, 42, 0.9);
+    border-color: #3b82f6;
+    /* Cool sapphire focus path tracker */
+    box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.15);
+}
+
+/* Primary Form Action Processing Button Layout - Royal Sapphire Scale */
+.btn-submit {
+    background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+    color: #ffffff;
+    border: none;
+    padding: 14px;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 10px;
+    cursor: pointer;
+    box-shadow: 0 4px 14px rgba(59, 130, 246, 0.3);
+    transition: all 0.2s ease;
+    margin-top: 1rem;
+}
+
+/* Interactive Hover/Active actions status properties */
+.btn-submit:hover {
+    box-shadow: 0 6px 20px rgba(59, 130, 246, 0.45);
+    filter: brightness(1.1);
+}
+
+.btn-submit:active {
+    transform: scale(0.98);
+}
+
+/* Condition-ready Result Dashboard Card Layout - Neon Glass Treatment */
+.result-card {
+    background: rgba(16, 185, 129, 0.05);
+    /* Soft ambient emerald layer bleed */
+    border: 1px dashed rgba(52, 211, 153, 0.3);
+    /* Translucent dashed neon wireframe */
+    border-radius: 12px;
+    padding: 1.75rem;
+    margin-top: 2.25rem;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    box-shadow: 0 10px 25px rgba(16, 185, 129, 0.05);
+}
+
+.result-label {
+    color: #34d399;
+    /* Radiant Emerald Green label text description */
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.emi-amount {
+    color: #10b981;
+    /* Primary bold interactive asset display mint green value */
+    font-size: 2.2rem;
+    font-weight: 800;
+    margin: 0;
+    letter-spacing: -0.5px;
+    text-shadow: 0 0 20px rgba(16, 185, 129, 0.2);
+}
+
+/* Mobile responsive layout collapse tracking rules */
+@media (max-width: 540px) {
+    .form-row {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+
+    .calculator-card {
+        padding: 2.5rem 1.5rem;
+    }
+}

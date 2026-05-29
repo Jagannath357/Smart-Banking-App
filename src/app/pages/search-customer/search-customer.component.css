@@ -1,0 +1,273 @@
+/* Container layout to center content on the page */
+.page-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 83.5vh;
+    background-color: #090d16;
+    /* Clean deep space canvas foundation */
+    padding: 3rem 1rem;
+    box-sizing: border-box;
+}
+
+/* Central module wrapper */
+.search-section {
+    width: 100%;
+    max-width: 620px;
+    /* Enhanced width footprint for card component balance */
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.search-section h2 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin: 0;
+    letter-spacing: -0.5px;
+    /* Soft cyan/blue glowing gradient text */
+    background: linear-gradient(to right, #06b6d4, #3b82f6);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Search Box Mechanics */
+.search-box {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+/* Integrated Deep Field Input Structure */
+.search-input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0.9rem 1rem 0.9rem 3rem;
+    /* Extra padding on left for the icon */
+    font-size: 1rem;
+    color: #ffffff;
+    background-color: rgba(15, 23, 42, 0.6);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    transition: all 0.2s ease;
+}
+
+.search-input::placeholder {
+    color: #475569;
+}
+
+/* Active Highlight Focus State with Cyber Halo Ring */
+.search-input:focus {
+    outline: none;
+    background-color: rgba(15, 23, 42, 0.95);
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.15);
+}
+
+.search-icon {
+    position: absolute;
+    left: 1.15rem;
+    font-size: 1.1rem;
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+/* Customer Data Profile Card - Glassmorphism Restructuring */
+.customer-card {
+    background: rgba(22, 30, 49, 0.65);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.35);
+    overflow: hidden;
+    transition: transform 0.25s cubic-bezier(0.2, 0.8, 0.2, 1),
+        box-shadow 0.25s ease,
+        border-color 0.25s ease;
+}
+
+/* Dynamic subtle lift animation map */
+.customer-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(59, 130, 246, 0.25);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+}
+
+/* Header inside the results card grid layout spacing */
+.card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1.5rem;
+    background-color: rgba(15, 23, 42, 0.4);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+.avatar {
+    width: 48px;
+    height: 48px;
+    background: linear-gradient(135deg, rgba(59, 130, 246, 0.2), rgba(37, 99, 235, 0.05));
+    border: 1px solid rgba(59, 130, 246, 0.3);
+    color: #60a5fa;
+    /* Vibrant sapphire text tint */
+    font-weight: 700;
+    font-size: 1.15rem;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 12px rgba(59, 130, 246, 0.15);
+    flex-shrink: 0;
+}
+
+.card-header h3 {
+    margin: 0 0 0.35rem 0;
+    color: #ffffff;
+    font-size: 1.25rem;
+    font-weight: 600;
+    letter-spacing: -0.3px;
+}
+
+/* Status Pill Badge */
+.badge {
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding: 0.25rem 0.6rem;
+    border-radius: 6px;
+    display: inline-block;
+}
+
+.badge-active {
+    background-color: rgba(16, 185, 129, 0.12);
+    color: #34d399;
+    /* Radiant Emerald Mint */
+    border: 1px solid rgba(16, 185, 129, 0.2);
+}
+
+/* Custom Micro Interaction Details Action button */
+.view-btn {
+    background: linear-gradient(135deg, #2563eb, #1d4ed8);
+    color: #ffffff;
+    border: none;
+    padding: 8px 16px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.2);
+    transition: all 0.2s ease;
+    flex-shrink: 0;
+}
+
+.view-btn:hover {
+    box-shadow: 0 6px 16px rgba(37, 99, 235, 0.4);
+    filter: brightness(1.1);
+    transform: translateY(-1px);
+}
+
+.view-btn:active {
+    transform: scale(0.97);
+}
+
+/* Profile Body Content Rows */
+.card-body {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.1rem;
+}
+
+.info-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.95rem;
+}
+
+.info-label {
+    color: #94a3b8;
+    /* Balanced slate text layout label descriptor */
+    font-weight: 500;
+}
+
+.info-value {
+    font-weight: 600;
+    color: #f1f5f9;
+}
+
+/* Typography styles for parameters values */
+.value-account {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 1.05rem;
+    color: #cbd5e1;
+    letter-spacing: 0.5px;
+}
+
+.value-balance {
+    color: #34d399;
+    /* Punchy mint green asset text */
+    font-size: 1.15rem;
+    font-weight: 700;
+}
+
+/* Appended styling helper for missing search matches */
+.no-results {
+    text-align: center;
+    padding: 2.5rem;
+    color: #64748b;
+    font-size: 0.98rem;
+    border: 1px dashed rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    background-color: rgba(15, 23, 42, 0.25);
+}
+/* Styling to convert the static search span into a professional clickable button */
+.search-box {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.search-btn-icon {
+    position: absolute;
+    right: 5px;
+    background: none;
+    border: none;
+    font-size: 1.2rem;
+    cursor: pointer;
+    color: #94a3b8;
+    padding: 10px;
+    transition: transform 0.2s ease;
+}
+
+.search-btn-icon:hover {
+    transform: scale(1.1);
+}
+
+/* Status state feedback blocks styles */
+.search-status-message {
+    text-align: center;
+    padding: 2.5rem;
+    border-radius: 12px;
+    margin-top: 1.5rem;
+    font-size: 1.1rem;
+    font-weight: 500;
+    border: 1px dashed rgba(255, 255, 255, 0.1);
+}
+
+.info-state {
+    background-color: rgba(99, 102, 241, 0.05);
+    color: #94a3b8;
+}
+
+.error-state {
+    background-color: rgba(239, 68, 68, 0.05);
+    color: #f87171;
+    border-color: rgba(239, 68, 68, 0.2);
+}
+.results-container{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}

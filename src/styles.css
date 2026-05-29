@@ -1,1 +1,28 @@
-/* You can add global styles to this file, and also import other style files */
+:root {
+    --bg-color: #f4f6f9;
+    /* Soft light gray background */
+    --primary-color: #0f172a;
+    /* Deep Navy */
+    --secondary-color: #1e293b;
+    /* Slate Blue */
+    --accent-color: #10b981;
+    /* Emerald Green (Success/Money) */
+    --text-main: #334155;
+    /* Dark Gray for readability */
+    --text-light: #ffffff;
+    /* White */
+    --font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: var(--font-family);
+}
+body {
+    margin: 0;
+    padding: 0;
+    font-family: var(--font-family);
+    background-color: #0f172a;
+    color: var(--text-main);
+}

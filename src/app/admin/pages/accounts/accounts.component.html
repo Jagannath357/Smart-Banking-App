@@ -1,0 +1,49 @@
+<app-admin-navbar></app-admin-navbar>
+<div class="account-page">
+
+    <div class="page-header-section">
+        <h2>Bank Accounts Management</h2>
+
+        <form class="search-container-box" (ngSubmit)="$event.preventDefault(); onSearchChange()">
+            <div class="search-input-wrapper">
+                <input type="text" name="adminSearchQuery" class="search-bar-input"
+                    placeholder="Search account holder names or numbers..." [(ngModel)]="searchQuery"
+                    (input)="onSearchChange()">
+                <button type="submit" class="search-action-btn">🔍 Search</button>
+            </div>
+        </form>
+    </div>
+
+    <div class="cards" *ngIf="accounts.length > 0">
+        <div class="card" *ngFor="let acc of accounts">
+            <div class="account-card-header">
+                <h3>{{ acc.number }}</h3>
+                <span class="status-badge" [ngClass]="{
+                    'badge-active': acc.status === 'Active',
+                    'badge-inactive': acc.status !== 'Active'
+                }">
+                    {{ acc.status }}
+                </span>
+            </div>
+
+            <div class="account-card-body">
+                <p class="holder-name">Owner: <strong>{{ acc.customerName }}</strong></p>
+                <div class="meta-row">
+                    <p class="data-detail-item"><span class="label">Type:</span> {{ acc.type }}</p>
+                    <p class="balance-text"><span class="label">Balance:</span> ₹{{ acc.balance | number:'1.2-2' }}</p>
+                </div>
+            </div>
+
+            <div class="card-actions-wrapper">
+                <button class="view-details-btn" (click)="onViewDetails(acc)">View Details</button>
+                <button class="remove-account-btn" (click)="onRemoveAccount(acc)">Remove</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="empty-accounts-state" *ngIf="accounts.length === 0">
+        <p>No account entries matched your dynamic search criterion: "<strong>{{ searchQuery }}</strong>"</p>
+    </div>
+
+</div>
+<app-footer></app-footer>

@@ -1,0 +1,31 @@
+<app-admin-navbar></app-admin-navbar>
+    <div class="report-page">
+
+        <h2>Bank Reports</h2>
+
+        <div class="report-grid">
+
+            <div class="box">
+                <h3>Total Users</h3>
+                <p>{{ totalUsers | number }}</p>
+            </div>
+
+            <div class="box">
+                <h3>Total Accounts</h3>
+                <p>{{ totalAccounts | number }}</p>
+            </div>
+
+            <div class="box">
+                <h3>Total Transactions</h3>
+                <p>{{ totalTransactions | number }}</p>
+            </div>
+
+            <div class="box">
+                <h3>Total Loans</h3>
+                <p>{{ totalLoans | number }}</p>
+            </div>
+
+        </div>
+
+    </div>
+    <app-footer></app-footer>

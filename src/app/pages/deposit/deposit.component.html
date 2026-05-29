@@ -1,0 +1,30 @@
+<app-navbar></app-navbar>
+<div class="page-container">
+    <div class="form-card">
+        <h2>Deposit Money</h2>
+        <p class="form-subtitle">Securely add funds to your account</p>
+
+        <form class="banking-form" #depositForm="ngForm" (ngSubmit)="onDeposit(depositForm)">
+            <div class="form-group">
+                <label for="acc-num">Account Number</label>
+                <input type="text" id="acc-num" name="accNum" class="form-input" placeholder="e.g., 1234 5678 9012"
+                    [(ngModel)]="depositData.accNum" required>
+            </div>
+
+            <div class="form-group">
+                <label for="cust-name">Customer Name</label>
+                <input type="text" id="cust-name" name="custName" class="form-input" placeholder="e.g., John Doe"
+                    [(ngModel)]="depositData.custName" required>
+            </div>
+
+            <div class="form-group">
+                <label for="amount">Amount (₹)</label>
+                <input type="number" id="amount" name="amount" class="form-input amount-input" placeholder="0.00"
+                    [(ngModel)]="depositData.amount" min="1" required>
+            </div>
+
+            <button type="submit" class="btn-submit" [disabled]="!depositForm.form.valid">Deposit Funds</button>
+        </form>
+    </div>
+</div>
+<app-footer></app-footer>

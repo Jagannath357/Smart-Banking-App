@@ -1,0 +1,20 @@
+<app-admin-navbar></app-admin-navbar>
+<div class="loan-page">
+
+    <h2>Loan Requests</h2>
+
+    <div class="loan-card-grid">
+
+        <div class="loan-card" *ngFor="let loan of loans">
+            <h3>{{loan.name}}</h3>
+            <p><span>Amount:</span> <strong>₹{{loan.amount}}</strong></p>
+            <p><span>Status:</span> <strong>{{loan.status}}</strong></p>
+
+            <button>Approve</button>
+            <button class="reject">Reject</button>
+        </div>
+
+    </div>
+
+</div>
+<app-footer></app-footer>

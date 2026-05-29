@@ -1,0 +1,306 @@
+.message-div {
+    width: 15rem;
+    position: fixed;
+    top: 2rem;
+    right: 2rem;
+    z-index: 1000;
+}
+
+.message-content {
+    background-color: #f8fafc;
+    padding: 1rem 1rem;
+    border-radius: 2px;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.1);
+    font-size: 1rem;
+    font-weight: 500;
+    text-align: center;
+    animation: slideIn 0.3s ease-out forwards;
+}
+
+.border-shirnk {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    height: 4px;
+    animation: borderShrinkRightToLeft 3s linear forwards;
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes borderShrinkRightToLeft {
+    0% {
+        width: 100%;
+        background-color: #3838b6;
+        /* Original Blue */
+    }
+
+    10% {
+        width: 90%;
+        background-color: #0284c7;
+        /* Sky Blue */
+    }
+
+    20% {
+        width: 80%;
+        background-color: #0d9488;
+        /* Teal */
+    }
+
+    30% {
+        width: 70%;
+        background-color: #19bb8d;
+        /* Original Light Green-Teal */
+    }
+
+    40% {
+        width: 60%;
+        background-color: #16a34a;
+        /* Vibrant Green */
+    }
+
+    50% {
+        width: 50%;
+        background-color: #26b449;
+        /* Original Mid Green */
+    }
+
+    60% {
+        width: 40%;
+        background-color: #ca8a04;
+        /* Yellow-Gold */
+    }
+
+    70% {
+        width: 30%;
+        background-color: #b3881b;
+        /* Original Amber/Ochre */
+    }
+
+    80% {
+        width: 20%;
+        background-color: #ea580c;
+        /* Deep Orange */
+    }
+
+    90% {
+        width: 10%;
+        background-color: #dc2626;
+        /* Crimson Red */
+    }
+
+    95% {
+        width: 5%;
+        background-color: #9333ea;
+        /* Purple Accent */
+    }
+
+    100% {
+        width: 0%;
+        background-color: #5318b2;
+        /* Original Deep Violet */
+    }
+}
+
+.toast-success {
+    color: #16a34a;
+}
+
+.toast-error {
+    color: #dc2626;
+}
+
+.page-container.admin-auth-bg {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: calc(100vh - 160px);
+    /* Offsets core layout standard header and footers */
+    /* background-color: #0f172a; */
+    /* Switches standard canvas background to deep dark slate navy */
+    padding: 2rem 1rem;
+    box-sizing: border-box;
+}
+
+/* High-security structural panel card wrapper style sheet */
+.admin-card {
+    background-color: #1e293b;
+    /* Sleek dark charcoal graphite sheet frame */
+    padding: 3rem 2.5rem;
+    border-radius: 12px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+    /* Pronounced, intense deep depth dark drop shadow */
+    border: 1px solid #334155;
+    /* Subtle protective dividing border line */
+    width: 100%;
+    max-width: 400px;
+}
+
+.login-header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+/* Security Flag warning pill badge element */
+.security-badge {
+    display: inline-block;
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: #38bdf8;
+    /* Luminous crisp clean sky blue alert value token */
+    background-color: rgba(56, 189, 248, 0.1);
+    padding: 0.25rem 0.75rem;
+    border-radius: 50px;
+    letter-spacing: 1px;
+    margin-bottom: 1rem;
+    border: 1px solid rgba(56, 189, 248, 0.2);
+}
+
+.admin-card h2 {
+    color: #ffffff;
+    /* Contrast absolute white text readability header */
+    margin: 0 0 0.5rem 0;
+    font-size: 1.75rem;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+.login-subtitle {
+    color: #94a3b8;
+    /* Softened slate silver typography color rule */
+    font-size: 0.85rem;
+    margin: 0;
+}
+
+/* Core Interface Forms Layout */
+.banking-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+/* Label textual design specifications */
+.form-group label {
+    color: #94a3b8;
+    /* High-readability layout descriptive silver font weights */
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Relative icon input spatial element tracking alignment values */
+.input-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.input-icon {
+    position: absolute;
+    left: 1rem;
+    font-size: 0.95rem;
+    opacity: 0.7;
+    /* Subtly blends icons into the dark element backgrounds */
+    pointer-events: none;
+}
+
+/* Hardened Form Inputs Core Styles */
+.admin-card .form-input {
+    width: 100%;
+    padding: 0.8rem 1rem 0.8rem 2.7rem;
+    /* Leaves absolute horizontal gap clear for placement icon */
+    font-size: 0.95rem;
+    color: #ffffff;
+    /* Ensures active data typing outputs absolute clean white text */
+    background-color: #0f172a;
+    /* Recessed pitch-dark slate input core color style */
+    border: 1px solid #475569;
+    border-radius: 6px;
+    box-sizing: border-box;
+    transition: all 0.2s ease-in-out;
+}
+
+/* Form Fields Interactive active high-glow focus properties system */
+.admin-card .form-input:focus {
+    outline: none;
+    border-color: #38bdf8;
+    /* Sky Sapphire blue focus marker glow boundary alignment */
+    box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.25);
+    background-color: #0f172a;
+}
+
+/* System Command Primary Verification Action Trigger button module sheets */
+.admin-card .btn-submit {
+    background-color: #0284c7;
+    /* Vivid Sapphire Command Blue corporate tone specs */
+    color: #ffffff;
+    border: none;
+    padding: 0.9rem;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+    margin-top: 0.5rem;
+    box-shadow: 0 4px 14px rgba(2, 132, 199, 0.3);
+}
+
+/* Admin Action Button interactive states mechanics controls */
+.admin-card .btn-submit:hover {
+    background-color: #0369a1;
+    /* Deepens response action button system layer on hover profiles */
+}
+
+.admin-card .btn-submit:active {
+    transform: scale(0.98);
+}
+/* Bottom contextual links */
+.login-footer {
+    margin-top: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.forgot-link,
+.back-link {
+    color: #6366f1;
+    /* Premium Indigo Accent for external references */
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 500;
+    transition: color 0.15s ease;
+}
+
+.forgot-link:hover,
+.back-link:hover {
+    color: #4f46e5;
+    text-decoration: underline;
+}
+
+.reset-div {
+    text-align: end;
+}
+
+.reset-div button {
+    padding: 0 5px;
+    border-radius: 50%;
+    cursor: pointer;
+}

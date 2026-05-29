@@ -1,0 +1,144 @@
+/* Container layout centering the component */
+.page-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: fit-content;
+    /* Adjusts for header/footer heights */
+    padding: 0;
+    box-sizing: border-box;
+    background: transparent;
+    /* Seamless blend inside parent wrapper grids */
+}
+
+/* Compact card layout for the statement summary - Dark Theme Capsule */
+.statement-card {
+    background-color: rgba(22, 30, 49, 0.65);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-radius: 12px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    width: 100%;
+    max-width: 750px;
+    /* Streamlined for quick, concise visual look */
+    overflow: hidden;
+}
+
+.statement-header {
+    padding: 1.75rem 1.75rem 1.25rem 1.75rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.statement-header h2 {
+    color: #ffffff;
+    margin: 0 0 0.25rem 0;
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.statement-subtitle {
+    color: #94a3b8;
+    font-size: 0.85rem;
+    margin: 0;
+}
+
+.table-container {
+    width: 100%;
+}
+
+/* Core Table Design Elements */
+.statement-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    font-size: 0.95rem;
+}
+
+/* Table Column Headers */
+.statement-table th {
+    background-color: rgba(15, 23, 42, 0.5);
+    color: #94a3b8;
+    /* Balanced light gray table headers */
+    font-weight: 600;
+    padding: 1rem 1.75rem;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Content Cells Layout */
+.statement-table td {
+    padding: 1.1rem 1.75rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+    color: #cbd5e1;
+    vertical-align: middle;
+}
+
+/* Remove last cell border to align perfectly with rounded card borders */
+.statement-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* Row interaction background shift */
+.statement-table tbody tr:hover {
+    background-color: rgba(255, 255, 255, 0.02);
+    transition: background-color 0.15s ease-in-out;
+}
+
+/* Custom spacing alignments */
+.col-date {
+    color: #94a3b8 !important;
+    /* Secondary muted slate tone */
+    font-size: 0.9rem;
+}
+
+/* Simplified Type Indicators */
+.txn-type {
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 0.2rem 0.5rem;
+    border-radius: 4px;
+}
+
+/* Glowing neon pills for immediate status scanning */
+.type-deposit {
+    background-color: rgba(16, 185, 129, 0.15);
+    color: #34d399;
+}
+
+.type-withdraw {
+    background-color: rgba(239, 68, 68, 0.15);
+    color: #f87171;
+}
+
+/* Color Coding Balances Changes */
+.col-amount {
+    font-weight: 600;
+    text-align: right;
+    /* Aligns numeric text values to the right margin cleanly */
+}
+
+.statement-table th:last-child {
+    text-align: right;
+    /* Keeps headers aligned over numeric rows */
+}
+
+.amount-in {
+    color: #34d399;
+    /* Green color asset increase display styling */
+}
+
+.amount-out {
+    color: #cbd5e1;
+    /* Clean white-grey neutral text */
+}
+/* Placeholder cell layout centering text alignment */
+.no-records {
+    text-align: center;
+    color: #475569;
+    padding: 2rem !important;
+    font-style: italic;
+    font-size: 0.95rem;
+}

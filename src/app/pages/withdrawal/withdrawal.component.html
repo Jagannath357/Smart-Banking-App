@@ -1,0 +1,24 @@
+<app-navbar></app-navbar>
+<div class="page-container">
+    <div class="form-card">
+        <h2>Withdrawal</h2>
+        <p class="form-subtitle">Securely debit funds from your account</p>
+
+        <form class="banking-form" #withdrawalForm="ngForm" (ngSubmit)="onWithdraw(withdrawalForm)">
+            <div class="form-group">
+                <label for="acc-num">Account Number</label>
+                <input type="text" id="acc-num" name="accNum" class="form-input" placeholder="e.g., 1234 5678 9012"
+                    [(ngModel)]="withdrawalData.accNum" required>
+            </div>
+
+            <div class="form-group">
+                <label for="amount">Amount (₹)</label>
+                <input type="number" id="amount" name="amount" class="form-input amount-input" placeholder="0.00"
+                    [(ngModel)]="withdrawalData.amount" min="1" required>
+            </div>
+
+            <button type="submit" class="btn-submit" [disabled]="!withdrawalForm.form.valid">Withdraw Funds</button>
+        </form>
+    </div>
+</div>
+<app-footer></app-footer>

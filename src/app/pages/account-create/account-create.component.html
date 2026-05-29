@@ -1,0 +1,53 @@
+<app-navbar></app-navbar>
+<div class="page-container">
+    <div class="form-card account-creation-card">
+        <h2>Create Bank Account</h2>
+        <p class="form-subtitle">Open a new secure savings or current account instance</p>
+
+        <form class="banking-form" #accountForm="ngForm" (ngSubmit)="onSubmit(accountForm)">
+            <div class="form-group">
+                <label for="cust-name">Customer Name</label>
+                <input type="text" id="cust-name" name="custName" class="form-input" placeholder="e.g., Jane Doe"
+                    [(ngModel)]="accountData.custName" required>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="acc-num">Account Number</label>
+                    <input type="text" id="acc-num" name="accNum" class="form-input" placeholder="e.g., 30491234567"
+                        [(ngModel)]="accountData.accNum" required>
+                </div>
+                <div class="form-group">
+                    <label for="acc-type">Account Type</label>
+                    <select id="acc-type" name="accType" class="form-input form-select"
+                        [(ngModel)]="accountData.accType" required>
+                        <option value="" disabled selected>Select Type</option>
+                        <option value="savings">Savings Account</option>
+                        <option value="current">Current Account</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="branch-name">Branch Name</label>
+                    <input type="text" id="branch-name" name="branchName" class="form-input"
+                        placeholder="e.g., Downtown Corporate" [(ngModel)]="accountData.branchName" required>
+                </div>
+                <div class="form-group">
+                    <label for="ifsc-code">IFSC Code</label>
+                    <input type="text" id="ifsc-code" name="ifscCode" class="form-input ifsc-input"
+                        placeholder="e.g., SBIN0001234" [(ngModel)]="accountData.ifscCode" required>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="initial-deposit">Initial Deposit Amount (₹)</label>
+                <input type="number" id="initial-deposit" name="initialDeposit" class="form-input deposit-amount-input"
+                    placeholder="0.00" [(ngModel)]="accountData.initialDeposit" min="0" required>
+            </div>
+
+            <button type="submit" class="btn-submit" [disabled]="!accountForm.form.valid">Create Account</button>
+        </form>
+    </div>
+</div>

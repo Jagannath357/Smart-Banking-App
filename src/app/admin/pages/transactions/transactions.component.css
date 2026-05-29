@@ -1,0 +1,142 @@
+.transaction-page {
+    padding: 40px 30px;
+    background: linear-gradient(135deg, #0f172a, #090d16);
+    min-height: 82.5vh;
+    color: #f1f5f9;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+h2 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 30px;
+    letter-spacing: -0.5px;
+    background: linear-gradient(to right, #f59e0b, #ef4444);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.table-container {
+    background: rgba(30, 41, 59, 0.45);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+    overflow-x: auto;
+    padding: 10px;
+}
+
+table {
+    width: 100%;
+    background: transparent;
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+th {
+    background: rgba(15, 23, 42, 0.7);
+    color: #94a3b8;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+    padding: 16px 20px;
+    text-align: left;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.08);
+}
+
+th:first-child {
+    border-radius: 10px 0 0 10px;
+}
+
+th:last-child {
+    border-radius: 0 10px 10px 0;
+}
+
+td {
+    padding: 16px 20px;
+    color: #cbd5e1;
+    font-size: 0.95rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+    transition: all 0.2s ease;
+}
+
+tr:hover td {
+    background: rgba(255, 255, 255, 0.02);
+    color: #ffffff;
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+/* Base metadata column modifications */
+.cell-date {
+    color: #94a3b8;
+    font-size: 0.85rem;
+}
+
+.cell-account {
+    letter-spacing: 0.5px;
+    color: #e2e8f0;
+}
+
+.cell-remark {
+    font-size: 0.85rem;
+    color: #64748b;
+}
+
+/* Contextual Status Badges setup */
+.type-badge {
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 20px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.badge-deposit {
+    background-color: rgba(16, 185, 129, 0.12);
+    color: #34d399;
+    border: 1px solid rgba(16, 185, 129, 0.2);
+}
+
+.badge-withdraw {
+    background-color: rgba(239, 68, 68, 0.12);
+    color: #f87171;
+    border: 1px solid rgba(239, 68, 68, 0.2);
+}
+
+.badge-transfer {
+    background-color: rgba(99, 102, 241, 0.12);
+    color: #818cf8;
+    border: 1px solid rgba(99, 102, 241, 0.2);
+}
+
+/* Explicit Financial Amount Flow Identifiers */
+.cell-amount {
+    font-weight: 600 !important;
+    letter-spacing: 0.3px;
+    text-align: right;
+}
+
+.text-credit {
+    color: #10b981 !important;
+    /* Mint-green tracking additions */
+}
+
+.text-debit {
+    color: #ef4444 !important;
+    /* Coral-red tracking deductions */
+}
+
+/* Fallback empty view row layout definitions */
+.empty-ledger-row {
+    text-align: center;
+    color: #475569;
+    padding: 3rem !important;
+    font-style: italic;
+    font-size: 0.95rem;
+}

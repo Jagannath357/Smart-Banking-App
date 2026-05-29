@@ -1,0 +1,119 @@
+.loan-page {
+    padding: 39px 30px;
+    /* Immersive, premium dark theme background */
+    background: linear-gradient(135deg, #0f172a, #0f111a);
+    min-height: 82.5vh;
+    color: #f8fafc;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+h2 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 30px;
+    /* Soft cyan/blue glowing gradient text */
+    background: linear-gradient(to right, #38bdf8, #6366f1);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Converted to a flexible responsive grid so cards sit beautifully side-by-side */
+.loan-page .loan-card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 20px;
+}
+
+.loan-card {
+    /* Premium translucent glassmorphism container */
+    background: rgba(30, 41, 59, 0.45);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    padding: 25px;
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+
+    /* Smooth transition for interactive hover effects */
+    transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* Card lift and subtle neon glow ring on hover */
+.loan-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(99, 102, 241, 0.3);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+}
+
+.loan-card h3 {
+    margin-top: 0;
+    font-size: 1.25rem;
+    color: #f1f5f9;
+    font-weight: 600;
+}
+
+.loan-card p {
+    font-size: 0.95rem;
+    color: #94a3b8;
+    margin: 12px 0;
+    display: flex;
+    justify-content: space-between;
+    /* Pushes labels to left and values to right */
+    align-items: center;
+}
+
+/* Highlight the loan amount specifically */
+.loan-card p:nth-of-type(1) strong {
+    color: #38bdf8;
+    /* Cyber blue for monetary values */
+    font-size: 1.15rem;
+}
+
+/* Style the pending status marker */
+.loan-card p:nth-of-type(2) strong {
+    color: #fbbf24;
+    /* Soft warning amber for pending status */
+    background: rgba(251, 191, 36, 0.1);
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+}
+
+/* Universal Button Styling (Approve Button) */
+button {
+    margin-top: 15px;
+    margin-right: 12px;
+    padding: 10px 22px;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: white;
+    cursor: pointer;
+
+    /* Modern glowing Emerald Green gradient */
+    background: linear-gradient(135deg, #059669, #10b981);
+    box-shadow: 0 4px 14px rgba(16, 185, 129, 0.2);
+    transition: all 0.2s ease;
+}
+
+button:hover {
+    box-shadow: 0 6px 20px rgba(16, 185, 129, 0.4);
+    filter: brightness(1.1);
+}
+
+/* Modern glowing Crimson Red gradient for Reject button */
+.reject {
+    background: linear-gradient(135deg, #dc2626, #ef4444);
+    box-shadow: 0 4px 14px rgba(239, 68, 68, 0.2);
+}
+
+.reject:hover {
+    box-shadow: 0 6px 20px rgba(239, 68, 68, 0.4);
+}
+
+/* Active push-down feedback click effect */
+button:active {
+    transform: scale(0.97);
+}
